@@ -1,25 +1,49 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-  <title>Banco Fictício</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banco Lab</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <h1>Meu Banco</h1>
+  <header>
+    <h2>BANCO <span>LAB</span></h2>
+    <p>Ambiente de demonstração</p>
+  </header>
 
-  <p>Bem-vindo!</p>
+  <main>
+    <section class="card">
+      <h1>Acesso ao laboratório</h1>
+      <p>Entre usando dados fictícios.</p>
 
-  <button>Entrar</button>
+      <form id="loginForm">
+        <label for="usuario">Usuário de teste</label>
+        <input id="usuario" placeholder="Digite seu usuário" required>
 
+        <label for="senha">Senha fictícia</label>
+        <input id="senha" type="password"
+          placeholder="Digite qualquer senha de teste" required>
+
+        <button type="submit">Entrar no laboratório</button>
+      </form>
+
+      <p id="mensagem" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Painel técnico</h2>
+      <div id="status">Sistema aguardando interação.</div>
+      <button id="diagnostico" type="button">
+        Executar diagnóstico
+      </button>
+      <pre id="log">Nenhum evento registrado.</pre>
+    </section>
+  </main>
+
+  <footer>Projeto educativo • Banco Lab</footer>
+
+  <script src="script.js"></script>
 </body>
-</html>body {
-  background-color: #222;
-  color: white;
-  font-family: Arial;
-}
-
-button {
-  background-color: purple;
-  color: white;
-  padding: 12px;
-}
+</html>
