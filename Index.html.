@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Banco Fictício</title>
+</head>
+
+<body>
+  <h1>Meu Banco</h1>
+
+  <p>Bem-vindo!</p>
+
+  <button>Entrar</button>
+
+</body>
+</html>body {
+  background-color: #222;
+  color: white;
+  font-family: Arial;
+}
+
+button {
+  background-color: purple;
+  color: white;
+  padding: 12px;
+}
